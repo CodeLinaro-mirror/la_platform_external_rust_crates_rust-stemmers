@@ -1,0 +1,20 @@
+name: "rust-stemmers"
+description: "A rust implementation of some popular snowball stemming algorithms"
+third_party {
+  identifier {
+    type: "crates.io"
+    value: "rust-stemmers"
+  }
+  identifier {
+    type: "Archive"
+    value: "https://static.crates.io/crates/rust-stemmers/rust-stemmers-1.2.0.crate"
+    primary_source: true
+  }
+  version: "1.2.0"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2024
+    month: 5
+    day: 7
+  }
+}
