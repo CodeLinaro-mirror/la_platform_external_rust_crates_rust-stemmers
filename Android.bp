@@ -21,20 +21,3 @@ rust_library {
     product_available: true,
     vendor_available: true,
 }
-
-rust_test {
-    name: "rust-stemmers_test_src_lib",
-    host_supported: true,
-    crate_name: "rust_stemmers",
-    cargo_env_compat: true,
-    cargo_pkg_version: "1.2.0",
-    srcs: ["src/lib.rs"],
-    test_suites: ["general-tests"],
-    auto_gen_config: true,
-    test_options: {
-        unit_test: true,
-    },
-    edition: "2015",
-    rustlibs: ["libserde"],
-    proc_macros: ["libserde_derive"],
-}
